@@ -2,6 +2,9 @@
 
 Projeto desenvolvido para a 2ª Avaliação (AV2) da disciplina de **Linguagens Formais e Autômatos** (6º Período de Ciência da Computação — UNINASSAU Paulista).
 
+## Apresentação (Prezi)
+* **Link dos slides:** [Acessar apresentação no Prezi](https://prezi.com/page/wvtjf38HofKwmfQNkEvhkn/simulador-de-m%C3%A1quina-de-turing-reconhecedor-e-transdutor?referral_token=h85QvElnB3FN)
+
 ## Fundamentação Formal
 
 O simulador implementa uma Máquina de Turing Determinística definida pela 7-tupla:
