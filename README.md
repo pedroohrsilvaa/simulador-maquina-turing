@@ -35,6 +35,9 @@ O código foi modularizado em Python 3.x utilizando apenas bibliotecas padrão (
 
 ```bash
 python main.py
+```
+
+## Declaração de Uso de Inteligência Artificial
 
 Registro de Uso de Inteligência Artificial
 Em conformidade com as orientações da disciplina, registra-se que a ferramenta de Inteligência Artificial Google Gemini foi utilizada como suporte de estudo na revisão da formalização matemática da 7-tupla, na estruturação modular das classes em Python e na organização da documentação deste projeto.
